@@ -22,7 +22,7 @@ My current work combines **ROS 2, Python, C++, Nav2, Gazebo, Isaac Sim, and comp
 
 **Languages**
 
-`Python` · `C++` · `JavaScript` · `TypeScript`
+`Python` · `C++` · `JavaScript` 
 
 **Robotics**
 
